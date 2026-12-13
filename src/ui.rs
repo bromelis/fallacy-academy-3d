@@ -280,7 +280,7 @@ impl FallacyApp {
                 Frame::none()
                     .fill(Color32::WHITE)
                     .rounding(Rounding::same(16.0))
-                    .stroke(Stroke::new(1.5, Color32::from_rgb(220, 206, 182)))
+                    .stroke(Stroke::new(1.5_f32, Color32::from_rgb(220, 206, 182)))
                     .inner_margin(Margin::symmetric(24.0, 16.0))
                     .show(ui, |ui| {
                         ui.vertical_centered(|ui| {
@@ -403,7 +403,7 @@ impl FallacyApp {
                         Frame::none()
                             .fill(bg)
                             .rounding(Rounding::same(16.0))
-                            .stroke(Stroke::new(2.0, border))
+                            .stroke(Stroke::new(2.0_f32, border))
                             .inner_margin(Margin::same(14.0))
                             .show(&mut cols[col], |ui| {
                                 ui.horizontal(|ui| {
@@ -716,7 +716,7 @@ impl FallacyApp {
         Frame::none()
             .fill(Color32::WHITE)
             .rounding(Rounding::same(14.0))
-            .stroke(Stroke::new(1.5, Color32::from_rgb(220, 206, 182)))
+            .stroke(Stroke::new(1.5_f32, Color32::from_rgb(220, 206, 182)))
             .inner_margin(Margin::symmetric(14.0, 9.0))
             .show(ui, |ui| {
                 ui.horizontal(|ui| {
@@ -818,7 +818,7 @@ impl FallacyApp {
             Frame::none()
                 .fill(Color32::WHITE)
                 .rounding(Rounding::same(18.0))
-                .stroke(Stroke::new(2.2, rgb(grade.theme.accent_rgb)))
+                .stroke(Stroke::new(2.2_f32, rgb(grade.theme.accent_rgb)))
                 .inner_margin(Margin::same(18.0))
                 .show(ui, |ui| {
                     // Teacher header + greeting
@@ -941,7 +941,7 @@ impl FallacyApp {
                     Frame::none()
                         .fill(Color32::from_rgb(254, 249, 235))
                         .rounding(Rounding::same(12.0))
-                        .stroke(Stroke::new(1.5, Color32::from_rgb(245, 198, 92)))
+                        .stroke(Stroke::new(1.5_f32, Color32::from_rgb(245, 198, 92)))
                         .inner_margin(Margin::same(12.0))
                         .show(ui, |ui| {
                             ui.label(
@@ -962,7 +962,7 @@ impl FallacyApp {
                     Frame::none()
                         .fill(Color32::from_rgb(254, 242, 242))
                         .rounding(Rounding::same(11.0))
-                        .stroke(Stroke::new(1.2, Color32::from_rgb(248, 113, 113)))
+                        .stroke(Stroke::new(1.2_f32, Color32::from_rgb(248, 113, 113)))
                         .inner_margin(Margin::same(11.0))
                         .show(ui, |ui| {
                             ui.label(
@@ -982,7 +982,7 @@ impl FallacyApp {
                     Frame::none()
                         .fill(Color32::from_rgb(240, 253, 244))
                         .rounding(Rounding::same(11.0))
-                        .stroke(Stroke::new(1.2, Color32::from_rgb(74, 222, 128)))
+                        .stroke(Stroke::new(1.2_f32, Color32::from_rgb(74, 222, 128)))
                         .inner_margin(Margin::same(11.0))
                         .show(ui, |ui| {
                             ui.label(
@@ -1154,7 +1154,7 @@ impl FallacyApp {
             Frame::none()
                 .fill(Color32::WHITE)
                 .rounding(Rounding::same(18.0))
-                .stroke(Stroke::new(2.4, rgb(grade.theme.accent_rgb)))
+                .stroke(Stroke::new(2.4_f32, rgb(grade.theme.accent_rgb)))
                 .inner_margin(Margin::same(16.0))
                 .show(ui, |ui| {
                     ui.horizontal(|ui| {
@@ -1190,7 +1190,7 @@ impl FallacyApp {
                 Frame::none()
                     .fill(Color32::from_rgb(254, 243, 199))
                     .rounding(Rounding::same(12.0))
-                    .stroke(Stroke::new(1.4, Color32::from_rgb(245, 158, 11)))
+                    .stroke(Stroke::new(1.4_f32, Color32::from_rgb(245, 158, 11)))
                     .inner_margin(Margin::same(11.0))
                     .show(ui, |ui| {
                         ui.label(
@@ -1211,7 +1211,7 @@ impl FallacyApp {
                     Frame::none()
                         .fill(Color32::from_rgb(254, 226, 226))
                         .rounding(Rounding::same(12.0))
-                        .stroke(Stroke::new(1.4, Color32::from_rgb(239, 68, 68)))
+                        .stroke(Stroke::new(1.4_f32, Color32::from_rgb(239, 68, 68)))
                         .inner_margin(Margin::same(11.0))
                         .show(ui, |ui| {
                             ui.label(
@@ -1252,7 +1252,7 @@ impl FallacyApp {
                 Frame::none()
                     .fill(Color32::from_rgb(240, 253, 244))
                     .rounding(Rounding::same(16.0))
-                    .stroke(Stroke::new(2.2, Color32::from_rgb(34, 197, 94)))
+                    .stroke(Stroke::new(2.2_f32, Color32::from_rgb(34, 197, 94)))
                     .inner_margin(Margin::same(16.0))
                     .show(ui, |ui| {
                         ui.label(
@@ -1288,7 +1288,7 @@ impl FallacyApp {
                         Frame::none()
                             .fill(Color32::WHITE)
                             .rounding(Rounding::same(11.0))
-                            .stroke(Stroke::new(1.3, Color32::from_rgb(134, 239, 172)))
+                            .stroke(Stroke::new(1.3_f32, Color32::from_rgb(134, 239, 172)))
                             .inner_margin(Margin::same(12.0))
                             .show(ui, |ui| {
                                 ui.label(
@@ -1374,7 +1374,7 @@ impl FallacyApp {
         Frame::none()
             .fill(Color32::from_rgb(255, 253, 244))
             .rounding(Rounding::same(20.0))
-            .stroke(Stroke::new(3.5, Color32::from_rgb(234, 179, 8)))
+            .stroke(Stroke::new(3.5_f32, Color32::from_rgb(234, 179, 8)))
             .inner_margin(Margin::same(24.0))
             .show(ui, |ui| {
                 ui.vertical_centered(|ui| {
@@ -1413,7 +1413,7 @@ impl FallacyApp {
                         Frame::none()
                             .fill(Color32::from_rgb(239, 246, 255))
                             .rounding(Rounding::same(14.0))
-                            .stroke(Stroke::new(1.5, rgb(next_g.theme.accent_rgb)))
+                            .stroke(Stroke::new(1.5_f32, rgb(next_g.theme.accent_rgb)))
                             .inner_margin(Margin::same(14.0))
                             .show(ui, |ui| {
                                 ui.label(
@@ -1564,7 +1564,7 @@ impl FallacyApp {
                             Color32::WHITE
                         })
                         .rounding(Rounding::same(12.0))
-                        .stroke(Stroke::new(1.3, Color32::from_rgb(218, 224, 232)))
+                        .stroke(Stroke::new(1.3_f32, Color32::from_rgb(218, 224, 232)))
                         .inner_margin(Margin::same(12.0))
                         .show(ui, |ui| {
                             ui.horizontal_wrapped(|ui| {
@@ -1629,7 +1629,7 @@ impl FallacyApp {
                 Frame::none()
                     .fill(Color32::from_rgb(255, 253, 245))
                     .rounding(Rounding::same(22.0))
-                    .stroke(Stroke::new(5.0, Color32::from_rgb(234, 179, 8)))
+                    .stroke(Stroke::new(5.0_f32, Color32::from_rgb(234, 179, 8)))
                     .inner_margin(Margin::same(28.0))
                     .show(ui, |ui| {
                         ui.set_max_width(w);
@@ -1827,7 +1827,7 @@ fn step_card(ui: &mut egui::Ui, title: &str, body: &str, accent: Color32) {
     Frame::none()
         .fill(Color32::WHITE)
         .rounding(Rounding::same(14.0))
-        .stroke(Stroke::new(2.0, accent))
+        .stroke(Stroke::new(2.0_f32, accent))
         .inner_margin(Margin::same(13.0))
         .show(ui, |ui| {
             ui.label(
@@ -1884,7 +1884,7 @@ fn fallacy_choice_button(ui: &mut egui::Ui, f: &FallacyEntry, was_wrong: bool) -
     let resp = Frame::none()
         .fill(bg)
         .rounding(Rounding::same(12.0))
-        .stroke(Stroke::new(1.6, border))
+        .stroke(Stroke::new(1.6_f32, border))
         .inner_margin(Margin::symmetric(11.0, 9.0))
         .show(ui, |ui| {
             ui.set_min_width(ui.available_width());
@@ -1910,7 +1910,7 @@ fn fallacy_choice_button(ui: &mut egui::Ui, f: &FallacyEntry, was_wrong: bool) -
         ui.painter().rect_stroke(
             resp.rect,
             Rounding::same(12.0),
-            Stroke::new(2.4, accent),
+            Stroke::new(2.4_f32, accent),
         );
     }
     resp.clicked()

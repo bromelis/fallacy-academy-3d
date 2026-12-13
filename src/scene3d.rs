@@ -359,7 +359,7 @@ pub fn render_classroom_3d(
     painter.rect_stroke(
         viewport,
         Rounding::same(16.0),
-        Stroke::new(2.0, Color32::from_rgb(198, 178, 152)),
+        Stroke::new(2.0_f32, Color32::from_rgb(198, 178, 152)),
     );
 }
 
@@ -894,7 +894,7 @@ fn draw_3d_overlays(
             };
             let pill = Rect::from_center_size(tp, Vec2::new(146.0, 24.0));
             painter.rect_filled(pill, Rounding::same(10.0), bg);
-            painter.rect_stroke(pill, Rounding::same(10.0), Stroke::new(1.5, Color32::WHITE));
+            painter.rect_stroke(pill, Rounding::same(10.0), Stroke::new(1.5_f32, Color32::WHITE));
             painter.text(
                 tp,
                 Align2::CENTER_CENTER,
@@ -929,7 +929,7 @@ fn draw_3d_overlays(
                 painter.rect_stroke(
                     pill,
                     Rounding::same(9.0),
-                    Stroke::new(1.2, Color32::from_rgba_unmultiplied(255, 255, 255, 190)),
+                    Stroke::new(1.2_f32, Color32::from_rgba_unmultiplied(255, 255, 255, 190)),
                 );
                 painter.text(
                     sp,
