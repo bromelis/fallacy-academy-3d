@@ -1,0 +1,37 @@
+app-id: io.github.fallacyclassroom.FallacyClassroom
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: fallacy-classroom
+
+finish-args:
+  # Wayland native display with X11 fallback
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  # OpenGL / GPU acceleration for egui/eframe
+  - --device=dri
+  # Note: Intentionally NO network permission — completely offline and child-safe!
+  # Save data automatically goes to $XDG_DATA_HOME (~/.var/app/io.github.fallacyclassroom.FallacyClassroom/data)
+
+build-options:
+  append-path: /usr/lib/sdk/rust-stable/bin
+  env:
+    CARGO_HOME: /run/build/fallacy-classroom/cargo
+
+modules:
+  - name: fallacy-classroom
+    buildsystem: simple
+    build-commands:
+      - cargo --offline fetch --manifest-path Cargo.toml --verbose
+      - cargo --offline build --release --verbose
+      - install -Dm755 target/release/fallacy-classroom /app/bin/fallacy-classroom
+      - install -Dm644 data/io.github.fallacyclassroom.FallacyClassroom.desktop /app/share/applications/io.github.fallacyclassroom.FallacyClassroom.desktop
+      - install -Dm644 data/io.github.fallacyclassroom.FallacyClassroom.metainfo.xml /app/share/metainfo/io.github.fallacyclassroom.FallacyClassroom.metainfo.xml
+      - install -Dm644 data/icons/hicolor/scalable/apps/io.github.fallacyclassroom.FallacyClassroom.svg /app/share/icons/hicolor/scalable/apps/io.github.fallacyclassroom.FallacyClassroom.svg
+    sources:
+      - type: dir
+        path: ..
+      - cargo-sources.json

@@ -1,0 +1,7 @@
+/target
+/vendor
+/.cargo
+/flatpak-build
+/flatpak-repo
+/fallacy-classroom.flatpak
+.DS_Store

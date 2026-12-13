@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.fallacyclassroom.FallacyClassroom</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Fallacy Academy 3D</name>
+  <summary>A cute 3D 12-grade classroom game teaching all 104 Wikipedia logical fallacies</summary>
+
+  <description>
+    <p>
+      Welcome to Fallacy Academy 3D! Written in Rust and packaged as an offline child-safe Flatpak,
+      Fallacy Academy 3D takes young thinkers on a 12-grade journey through all 104 logical fallacies
+      from Wikipedia's List of fallacies—from simple everyday playground tricks in Grade 1 up to
+      formal propositional logic and Aristotelian syllogisms in Grade 12.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Interactive cute 3D classrooms you can orbit and zoom, with 12 unique room themes, 3D teachers, and 104 cute 3D student classmates</li>
+      <li>In every grade, your 3D teacher teaches each logical fallacy at the chalkboard before you practice spotting them on your classmates</li>
+      <li>Grade-to-grade progression from Grade 1 (Sunny Sprouts) to Grade 12 (Grandmaster Academy), plus an optional teacher/parent Unlock All Grades toggle</li>
+      <li>Searchable 104-fallacy encyclopedia, gentle teacher hints, fair-argument rewrites, gold stars, and an Academy Diploma</li>
+      <li>Completely offline, ad-free, and sandboxed for children</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.fallacyclassroom.FallacyClassroom.desktop</launchable>
+
+  <categories>
+    <category>Education</category>
+    <category>Game</category>
+    <category>KidsGame</category>
+  </categories>
+
+  <keywords>
+    <keyword>logic</keyword>
+    <keyword>fallacies</keyword>
+    <keyword>critical thinking</keyword>
+    <keyword>kids</keyword>
+    <keyword>3D</keyword>
+    <keyword>classroom</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="2.0.0" date="2026-12-12">
+      <description>
+        <p>Major rewrite adding cute interactive 3D classrooms, 12 progressive grades with 12 3D teachers, pre-practice teacher lessons, and all 104 logical fallacies from Wikipedia's List of fallacies.</p>
+      </description>
+    </release>
+  </releases>
+
+  <developer id="io.github.fallacyclassroom">
+    <name>Fallacy Classroom Contributors</name>
+  </developer>
+</component>

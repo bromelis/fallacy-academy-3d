@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Fallacy Academy 3D
+GenericName=3D Logic Classroom Game for Kids
+Comment=Learn all 104 logical fallacies grade-by-grade with cute 3D teachers and classmates!
+Exec=fallacy-classroom
+Icon=io.github.fallacyclassroom.FallacyClassroom
+Terminal=false
+Categories=Education;Game;KidsGame;LogicGame;
+Keywords=logic;fallacies;kids;education;3d;classroom;critical thinking;game;
+StartupNotify=true
+StartupWMClass=io.github.fallacyclassroom.FallacyClassroom

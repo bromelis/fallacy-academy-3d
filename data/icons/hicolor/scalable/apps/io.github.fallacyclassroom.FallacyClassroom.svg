@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Wooden classroom chalkboard frame -->
+  <rect x="8" y="14" width="112" height="92" rx="14" fill="#9C6636" stroke="#6E4420" stroke-width="4"/>
+  <!-- Green chalkboard slate -->
+  <rect x="17" y="23" width="94" height="74" rx="7" fill="#1F4E3A"/>
+  <!-- Chalk tray -->
+  <rect x="28" y="102" width="72" height="10" rx="4" fill="#7A4B24"/>
+  <rect x="38" y="98" width="18" height="5" rx="2" fill="#F8FAFC"/>
+  <rect x="62" y="98" width="14" height="5" rx="2" fill="#FDE047"/>
+
+  <!-- Cute speech bubble on chalkboard -->
+  <rect x="26" y="32" width="52" height="32" rx="10" fill="#FEF9C3"/>
+  <polygon points="36,64 46,64 34,74" fill="#FEF9C3"/>
+  <!-- Logic check lines inside bubble -->
+  <line x1="36" y1="44" x2="66" y2="44" stroke="#1F4E3A" stroke-width="4" stroke-linecap="round"/>
+  <line x1="36" y1="54" x2="56" y2="54" stroke="#3B82F6" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Detective magnifying glass with gold star -->
+  <line x1="88" y1="74" x2="108" y2="94" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <line x1="88" y1="74" x2="108" y2="94" stroke="#B45309" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="78" cy="64" r="20" fill="#DBEAFE" stroke="#F59E0B" stroke-width="6"/>
+  <!-- Gold star inside lens -->
+  <polygon
+    points="78,50 82,59 92,60 84,67 86,77 78,72 70,77 72,67 64,60 74,59"
+    fill="#FACC15"
+    stroke="#B45309"
+    stroke-width="1.5"
+    stroke-linejoin="round"/>
+</svg>
